@@ -1,0 +1,23 @@
+version = 1
+
+[[cases]]
+id = "clip-studio-v1"
+format = "clip"
+source = "Clip Studio Paint v1.clip"
+reference = "Clip Studio Paint v1.png"
+source_sha256 = "a8985b7e031c09aa975ce51bf5a4a0bf9b8a6d4df219e5caec99d07dd387d197"
+reference_sha256 = "6d71404b232a9b567bf42e24249bbc13d26ed6f167b6fa26c05353814d28a7c7"
+preview_sha256 = "2913fcbc63681ce277c306a7ab1d1768be9eae99e848f814036b7e9f2201e23e"
+canvas_width = 3508
+canvas_height = 2480
+preview_width = 1754
+preview_height = 1240
+# Observed mean absolute RGBA difference: 0.1887 on a 0-255 scale.
+# The small margin accommodates resampling rounding; not a perceptual metric.
+max_mean_absolute_difference = 1.0
+application = "Clip Studio Paint"
+application_version = "v1 per owner filename; exact build unknown"
+provenance = "Supplied by repository owner for local preview-extractor testing, 2026-11-25"
+creator = "Not recorded"
+third_party_assets = "Not assessed"
+license = "NOASSERTION"
