@@ -21,3 +21,24 @@ provenance = "Supplied by repository owner for local preview-extractor testing, 
 creator = "Not recorded"
 third_party_assets = "Not assessed"
 license = "NOASSERTION"
+
+[[cases]]
+id = "rebelle-pro-v8"
+format = "reb"
+source = "Rebelle Pro v8.reb"
+reference = "Rebelle Pro v8.png"
+source_sha256 = "1e722ae8f44c22926afc753aa75d5403c1b96227d62582aa93ccad8208a778b6"
+reference_sha256 = "c0b8eedfe7b85039b021f25c1f325dd80d51e7d02bb456ca76ca5b4a92962928"
+preview_sha256 = "1c075fa52eede7a69632d2503e7737819234eda17e6e54fa98a6b2ba79bc5542"
+canvas_width = 2339
+canvas_height = 1654
+preview_width = 1024
+preview_height = 724
+# Observed mean absolute RGBA difference: 0.9057 on a 0-255 scale.
+max_mean_absolute_difference = 1.1
+application = "Rebelle Pro"
+application_version = "8.3.4; file format 8, recorded in artwork.xml"
+provenance = "Supplied by repository owner for local preview-extractor testing, 2026-11-26"
+creator = "Not recorded"
+third_party_assets = "Not assessed"
+license = "NOASSERTION"
