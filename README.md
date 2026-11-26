@@ -14,9 +14,11 @@ file does not change its SHA-256 hash.
 
 - `Clip Studio Paint v1.clip`: owner-supplied single-canvas document.
 - `Clip Studio Paint v1.png`: matching owner-supplied full-size PNG export.
+- `Rebelle Pro v8.reb` / `.png`: owner-supplied document and export; artwork.xml reports 8.3.4, file format 8.
+- `ArtRage Vitae.ptg` / `.png`: owner-supplied document and export; the saved full-canvas PNG is validated against the export.
 - `manifest.toml`: provenance, hashes, expected dimensions and comparison limit.
 
-The application generation comes from the owner's filename; the precise build
+For the CLIP case, the application generation comes from the owner's filename; the precise build
 number is unknown. The saved preview is smaller than the export, so the corpus
 check compares it with a Lanczos3-resized export rather than requiring identical
 pixels. The extracted PNG's hash is checked separately for byte-exact extraction.
@@ -50,3 +52,7 @@ or distributing the corpus. No remote is configured by the initial local setup.
 
 Generated outputs belong outside the corpus. Keep each new input paired with
 its reference output and record its provenance and expected results in the manifest.
+
+ArtRage Vitae PTG and its PNG export were supplied for local extractor testing on
+2026-11-26. The manifest records hashes, geometry and saved-canvas comparison;
+exact build, creator and redistribution licence remain unconfirmed.
