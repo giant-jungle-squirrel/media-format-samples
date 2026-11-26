@@ -1,2 +1,7 @@
 .DS_Store
 *.tmp
+
+# Private third-party reference files: never commit.
+/Procreate.procreate
+/Procreate.png
+/Procreate.jpg

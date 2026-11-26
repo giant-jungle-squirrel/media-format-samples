@@ -56,3 +56,23 @@ its reference output and record its provenance and expected results in the manif
 ArtRage Vitae PTG and its PNG export were supplied for local extractor testing on
 2026-11-26. The manifest records hashes, geometry and saved-canvas comparison;
 exact build, creator and redistribution licence remain unconfirmed.
+
+## ProCraft 0.8.0 comparison (2026-11-26)
+
+`ProCraft v080.png`, `ProCraft_v080.procreate` and
+`ProCraft_v080.procraft` are owner-authorized local test examples. Both document
+containers use ZIP, a binary `Document.archive` keyed archive and a saved
+`QuickLook/Thumbnail.png`, matching the preview layout observed in one private
+real Procreate document. This is preview compatibility evidence, not a claim of
+full document/layer interchange: the real file uses `.chunk` tile entries while
+these ProCraft files use `.lz4`. The two ProCraft saves have byte-identical saved
+PNGs and matching multisets of 192 tile payloads, with different UUIDs and elapsed
+time metadata. Their 1024 × 683 preview represents a 2880 × 1920 canvas; mean RGBA
+difference from the resized export is 0.4970/255.
+
+The private `Procreate.procreate` and its `Procreate.jpg` reference (also guard
+`Procreate.png`) are NOT redistributable, are ignored, and must never be staged,
+committed or copied into test fixtures. No extracted private artwork is included.
+Only structural observations and comparison measurements are retained in iCatalog's
+format notes. The ProCraft files' commit permission is not a public artwork
+licence; their redistribution licence remains NOASSERTION pending an explicit grant.

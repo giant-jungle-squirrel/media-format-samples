@@ -63,3 +63,45 @@ provenance = "Supplied by repository owner for local preview-extractor testing, 
 creator = "Not recorded"
 third_party_assets = "Not assessed"
 license = "NOASSERTION"
+
+[[cases]]
+id = "procraft-v080-procreate"
+format = "procreate"
+source = "ProCraft_v080.procreate"
+reference = "ProCraft v080.png"
+source_sha256 = "cb7b8332ab914306fcd7eb60d10165c77946782844b6b764f11370b77632c779"
+reference_sha256 = "fc610f284c5acdd7ef2f5bb15a6f4a1c69b7e8741b9aa532536ea09294de7f0f"
+preview_sha256 = "795b118db64c62e2af5765f9442055e76cb723c1b651ceb71c70df008a524a3e"
+canvas_width = 2880
+canvas_height = 1920
+preview_width = 1024
+preview_height = 683
+# Observed mean absolute RGBA difference: 0.4970/255, Lanczos3 resize.
+max_mean_absolute_difference = 0.6
+application = "ProCraft"
+application_version = "0.8.0 per owner filename; archive document version 2"
+provenance = "Owner-supplied artwork; owner authorized committing the three ProCraft files for local testing, 2026-11-26"
+creator = "Repository owner, per supplied authorization"
+third_party_assets = "Not assessed"
+license = "NOASSERTION"
+
+[[cases]]
+id = "procraft-v080-procraft"
+format = "procraft"
+source = "ProCraft_v080.procraft"
+reference = "ProCraft v080.png"
+source_sha256 = "9d71e9a764401c387f9999f12211eee6bf12112711a53acb25f7d1fbb596f4ab"
+reference_sha256 = "fc610f284c5acdd7ef2f5bb15a6f4a1c69b7e8741b9aa532536ea09294de7f0f"
+preview_sha256 = "795b118db64c62e2af5765f9442055e76cb723c1b651ceb71c70df008a524a3e"
+canvas_width = 2880
+canvas_height = 1920
+preview_width = 1024
+preview_height = 683
+# Observed mean absolute RGBA difference: 0.4970/255, Lanczos3 resize.
+max_mean_absolute_difference = 0.6
+application = "ProCraft"
+application_version = "0.8.0 per owner filename; archive document version 2"
+provenance = "Owner-supplied artwork; owner authorized committing the three ProCraft files for local testing, 2026-11-26"
+creator = "Repository owner, per supplied authorization"
+third_party_assets = "Not assessed"
+license = "NOASSERTION"
